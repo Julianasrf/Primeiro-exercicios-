@@ -1,0 +1,2 @@
+# Primeiro-exercicios-
+Exercicios Faculdade 
